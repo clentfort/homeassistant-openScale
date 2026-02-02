@@ -34,3 +34,8 @@ python3 src/openscale_cli/main.py
 ```
 
 This will output a list of discovered Bluetooth devices.
+
+## Repository Structure
+
+*   `src/openscale_cli/`: The Python library and CLI for scale communication.
+*   `java_reference/`: Core logic from the original openScale Android app, kept as reference for porting drivers to Python.
